@@ -2,7 +2,7 @@ import React, { Component } from 'react'
 import Navbar from './components/Navbar'
 import News from './components/News'
 import {
-  BrowserRouter as Router,
+  BrowserRouter ,
   Routes,
   Route
 } from "react-router-dom";
@@ -21,7 +21,7 @@ export default class App extends Component {
   render() {
     return (
       <div>
-      <Router>
+      <BrowserRouter basename="/newsapp">
       <Navbar/>
       <LoadingBar height={2} 
         color="#f11946"
@@ -36,7 +36,7 @@ export default class App extends Component {
         <Route exact path="/technology" element={<News setProgress={this.setProgress} key="technology" apiKey={this.apiKey}  pageSize={this.pageSize} country="us" category="technology"/>} />
          
       </Routes>
-      </Router>
+      </BrowserRouter>
       </div>
     )
   }

@@ -69,7 +69,7 @@ export  class News extends Component {
   render() {
     return (
       <>
-      <h1 className='text-center mt-4'>News App - Top {this.capitalizeFirstLetter(this.props.category)} Headlines</h1>
+      <h1 className='text-center ' style={{marginTop: '90px'}}>News App - Top {this.capitalizeFirstLetter(this.props.category)} Headlines</h1>
         {this.state.loading && <Spinner/>}
          <InfiniteScroll
           dataLength={this.state.articles.length}
